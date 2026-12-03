@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gracesermons.org/</loc><lastmod>2026-11-12</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://gracesermons.org/sermons</loc><lastmod>2026-11-12</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-  <url><loc>https://gracesermons.org/music</loc><lastmod>2026-11-12</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gracesermons.org/hymns</loc><lastmod>2026-11-12</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gracesermons.org/devotional</loc><lastmod>2026-11-12</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gracesermons.org/</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://gracesermons.org/sermons</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://gracesermons.org/music</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gracesermons.org/hymns</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gracesermons.org/devotional</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://gracesermons.org/bible</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gracesermons.org/reach</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://gracesermons.org/support</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -18,9 +18,9 @@
   <url><loc>https://gracesermons.org/sermon/90ea256f-45bb-44fb-a530-d4843d58fac4</loc><lastmod>2026-09-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/694220eb-040f-4815-93cb-41278d089105</loc><lastmod>2026-08-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/39735cca-8d0b-4acb-ae51-2947a038cd19</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gracesermons.org/sermon/98e8498f-fa58-4f56-8155-7ecc8f4c61c2</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gracesermons.org/sermon/c9843ed7-d26c-42c4-bc0d-6ba4a16ce423</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/97019729-05f2-4b48-8300-49f9b2467f77</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gracesermons.org/sermon/c9843ed7-d26c-42c4-bc0d-6ba4a16ce423</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gracesermons.org/sermon/98e8498f-fa58-4f56-8155-7ecc8f4c61c2</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/0b486b48-382e-4c4f-bca3-a36e5e539bee</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/464a9866-4e19-4494-aa79-f3a789517e35</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/49c374e9-17be-4ab2-b069-7a1ee36c93c9</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -29,13 +29,13 @@
   <url><loc>https://gracesermons.org/sermon/45672f6f-5771-436f-8ec3-0abc43959e65</loc><lastmod>2026-08-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/e1a927cd-3324-4bbf-bd92-85507f2eccfd</loc><lastmod>2026-08-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/4a4d735d-1cc7-4852-ade1-9c5d5611d3f0</loc><lastmod>2026-08-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gracesermons.org/sermon/fb95c811-5718-4907-9588-6e0c1b2a8ae7</loc><lastmod>2026-03-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gracesermons.org/sermon/e58546e4-2e30-4026-aed1-e0ced17f2440</loc><lastmod>2026-03-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gracesermons.org/sermon/2dee2b11-42d1-49d0-8405-a27079e5864d</loc><lastmod>2026-03-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/f4efe5c6-7092-439c-9648-687b44b26390</loc><lastmod>2026-03-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gracesermons.org/sermon/2dee2b11-42d1-49d0-8405-a27079e5864d</loc><lastmod>2026-03-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gracesermons.org/sermon/e58546e4-2e30-4026-aed1-e0ced17f2440</loc><lastmod>2026-03-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gracesermons.org/sermon/fb95c811-5718-4907-9588-6e0c1b2a8ae7</loc><lastmod>2026-03-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/89761cdf-f9ae-4db1-b8fc-763c653f66a3</loc><lastmod>2026-08-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gracesermons.org/sermon/f5968e0c-8fe5-4ab0-8cf9-e458bcfcfbc0</loc><lastmod>2026-08-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/a601e5c2-e967-4fd8-95e6-e932587907a6</loc><lastmod>2026-08-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gracesermons.org/sermon/f5968e0c-8fe5-4ab0-8cf9-e458bcfcfbc0</loc><lastmod>2026-08-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/d49093dc-c53d-4fbd-bda5-e796d1c6682c</loc><lastmod>2026-03-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/dd00f828-979b-400a-81c2-972353e05906</loc><lastmod>2026-03-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/04a43e3a-0a50-43a0-9071-d04cb6844ed3</loc><lastmod>2026-03-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -156,15 +156,15 @@
   <url><loc>https://gracesermons.org/sermon/4031512d-938c-4f4f-b388-025d7a3f20ab</loc><lastmod>2026-08-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/44a94f25-ba02-43ba-80a7-f110f49ace52</loc><lastmod>2026-08-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/6cefcd79-dabe-4b51-a9ce-fe724babad69</loc><lastmod>2026-08-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gracesermons.org/sermon/3ce4ccf3-deee-4760-bbcd-330012703643</loc><lastmod>2026-08-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/66de4b5c-26c7-46d4-8798-0a15bc64afdb</loc><lastmod>2026-08-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gracesermons.org/sermon/3ce4ccf3-deee-4760-bbcd-330012703643</loc><lastmod>2026-08-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/c4f35804-43ac-4e38-b5b4-e0ef81815b04</loc><lastmod>2026-08-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gracesermons.org/sermon/d796d752-661b-4da2-91e3-de652ba06434</loc><lastmod>2026-08-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/6038a410-20b8-48e6-8e1b-7505076688d8</loc><lastmod>2026-08-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/3327c38f-fcb4-4aca-9691-b2ef96e1bb67</loc><lastmod>2026-08-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gracesermons.org/sermon/d796d752-661b-4da2-91e3-de652ba06434</loc><lastmod>2026-08-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/79aadca7-a556-43eb-9e68-e8ab9568a051</loc><lastmod>2026-08-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gracesermons.org/sermon/bd6120b4-b32c-42c6-aa6d-9cf536905033</loc><lastmod>2026-08-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/f6e342d5-808d-44f2-8a7d-d75c540975cb</loc><lastmod>2026-08-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gracesermons.org/sermon/bd6120b4-b32c-42c6-aa6d-9cf536905033</loc><lastmod>2026-08-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/8cdb8863-e40f-48f6-ac44-c1d98fc83b0e</loc><lastmod>2026-08-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/c0e2c166-2c4e-4462-a8f8-566bbbc47f47</loc><lastmod>2026-08-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gracesermons.org/sermon/f5ebf024-6907-4c6c-84ba-f80a454b5f71</loc><lastmod>2026-08-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
