@@ -5,20 +5,42 @@ Options -Indexes
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # One address per page. Search engines treat www and non-www as two sites
+  # unless one redirects to the other.
+  RewriteCond %{HTTP_HOST} ^www\.gracesermons\.org$ [NC]
+  RewriteRule ^(.*)$ https://gracesermons.org/$1 [R=301,L]
+
+  # Left over from the old app landing page; still in Google's index.
+  RewriteRule ^download/?$ https://gracesermons.org/ [R=301,L]
+
   # Serve real files and directories directly
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
-  # Pre-rendered share pages: crawlers (Facebook, X, WhatsApp, iMessage) do not
-  # run JavaScript, so they need real HTML with Open Graph tags. Serve it for
-  # the exact shared URL so the link never changes shape.
-  RewriteCond %{DOCUMENT_ROOT}/sermon/$1.html -f
-  RewriteRule ^sermon/([A-Za-z0-9._-]+)/?$ /sermon/$1.html [L]
+  # /sermons/ and /sermons are the same page; keep one.
+  RewriteRule ^(.+)/$ https://gracesermons.org/$1 [R=301,L]
 
-  # Everything else is a client-side route — hand it to the app
-  RewriteRule ^ index.html [L]
+  # Pre-rendered pages (scripts/generate-share-pages.mjs). Crawlers do not
+  # reliably run JavaScript, so every public page has a real HTML file with its
+  # own title, canonical address, text and links. It is served at the page's
+  # normal address, so links never change shape.
+  RewriteCond %{DOCUMENT_ROOT}/$1/$2.html -f
+  RewriteRule ^(sermon|pastor|series)/([A-Za-z0-9._-]+)$ /$1/$2.html [L]
+  RewriteCond %{DOCUMENT_ROOT}/pages/$1.html -f
+  RewriteRule ^([a-z-]+)$ /pages/$1.html [L]
+
+  # Routes with no file of their own: something uploaded since the last build,
+  # the admin page, the old /give link. The bare app works these out itself.
+  RewriteRule ^(sermon|pastor|series)/[A-Za-z0-9._-]+$ /app.html [L]
+  RewriteRule ^(admin|give)$ /app.html [L]
+
+  # Anything else does not exist. Say so with a real 404, so search engines do
+  # not file made-up addresses as copies of the home page.
+  RewriteRule ^ - [R=404,L]
 </IfModule>
+
+ErrorDocument 404 /404.html
 
 # Long-lived caching for hashed build assets; HTML always revalidates
 <IfModule mod_expires.c>
